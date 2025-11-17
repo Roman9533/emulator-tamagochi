@@ -30,3 +30,9 @@ while (isRunning) {
             hunger += 5;
             alert("Вы поиграли с питомцем!");
             break;
+
+            case "3":
+            health += Math.floor(Math.random() * 6 + 15);
+            hunger += 5;
+            alert("Питомец поспал и восстановил здоровье.");
+            break;
