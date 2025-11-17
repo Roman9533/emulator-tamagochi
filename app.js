@@ -36,3 +36,13 @@ while (isRunning) {
             hunger += 5;
             alert("Питомец поспал и восстановил здоровье.");
             break;
+
+            case "4":
+            alert("Вы вышли из игры.");
+            isRunning = false;
+            continue;
+
+            default:
+            alert("Неверный ввод. Выберите вариант 1–4.");
+            continue;
+             }
