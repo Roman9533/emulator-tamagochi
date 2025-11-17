@@ -24,3 +24,9 @@ while (isRunning) {
             happiness -= 5;
             alert("Вы покормили питомца!");
             break;
+
+            case "2":
+            happiness += Math.floor(Math.random() * 6 + 10); 
+            hunger += 5;
+            alert("Вы поиграли с питомцем!");
+            break;
