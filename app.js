@@ -45,4 +45,28 @@ while (isRunning) {
             default:
             alert("Неверный ввод. Выберите вариант 1–4.");
             continue;
-             }
+            }
+
+            hunger = Math.min(Math.max(hunger, 0), 100);
+            happiness = Math.min(Math.max(happiness, 0), 100);
+            health = Math.min(Math.max(health, 0), 100);
+
+            hunger += 5;
+            happiness -= 5;
+            health -= 5;
+
+            if (hunger >= 100) {
+        alert("Ваш питомец умер от голода... ");
+        break;
+    }
+            if (happiness <= 0) {               
+        alert("Ваш питомец впал в депрессию и убежал... ");
+        break;
+    }
+            if (health <= 0) {
+        alert("Ваш питомец умер от болезни...");
+        break;
+    }
+}
+
+alert("Игра окончена.");
